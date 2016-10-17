@@ -1,1 +1,1 @@
-Welcome to the spartify wiki!
+# OpenSourcery Wiki
