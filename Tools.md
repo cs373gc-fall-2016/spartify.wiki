@@ -1,1 +1,0 @@
-Insert description of use of angular2 + react, bootstrap, aws beanstalk, flask, postgresql, sqlalchemy, apiary, travis, and slack (lol)
