@@ -1,5 +1,5 @@
-* Home
-* Introduction
+* [Home]
+* [Introduction]
 * Design
 * Front-End
 * Back-End
