@@ -33,7 +33,7 @@ set of routes is for the REST API (documented in the [[Design]] page). The secon
 with data from the database. This templating system will be replaced with an Angularjs implementation of the front end in phase 2.
 
 ### Flask SQLAlchemy
-The back end uses the [Flask SQLAlchemy](http://flask-sqlalchemy.pocoo.org/2.1/) library to construct the various model classes. This framework allows  the use of the models as a database schema and creates the database tables using the models. This is done as follows from the project directory:
+The back end uses the [Flask SQLAlchemy](http://flask-sqlalchemy.pocoo.org/2.1/) library to construct the various model classes. This framework allows the use of the models as a database schema with the ability to create the database tables from the model classes. This is done as follows from the project directory:
 ```
 $ python
 >>> import db from backend
