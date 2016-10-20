@@ -12,7 +12,7 @@ In accordance with our vision for OpenSourcery's [front end ](https://github.com
  Allows us our .me domain at no cost to us.
 
 ### Amazon Web Services (AWS)
-Amazon Web Services is a powerful and robust platform for deploying web apps. Being college students, we don't exactly have the means to afford our own servers, much less set them up for the entire internet to access. Amazon has done all of that work for us with their automated app creating tool Elastic Beanstalk. Now we reap the benefits of having a backend accessible. Still more, Amazon provides a DNS service, Route 53, to direct users to our site. All it took was to add the domains Route 53 gave us to the list of domains recognized by our site on Namecheap.
+[Amazon Web Services](https://aws.amazon.com/?) is a powerful and robust platform for deploying web apps. Being college students, we don't exactly have the means to afford our own servers, much less set them up for the entire internet to access. Amazon has done all of that work for us with their automated app creating tool Elastic Beanstalk. Now we reap the benefits of having a backend accessible. Still more, Amazon provides a DNS service, Route 53, to direct users to our site. All it took was to add the domains Route 53 gave us to the list of domains recognized by our site on Namecheap.
 
 ## Documentation
 ### Apiary
