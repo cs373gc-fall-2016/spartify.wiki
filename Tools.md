@@ -29,7 +29,7 @@ In accordance with our vision for OpenSourcery's [front end ](https://github.com
 ## Back end
 ### Flask
 The back end uses [Flask](http://flask.pocoo.org/) to create the various routes. The are two sets of routes implemented at the moment. The first
-set of routes is for the REST API (documented in the [[Design]] page). The second set of routes defines is used for the front end pages. The backend uses the Jinja2 template framework included with Flask to populate the front end template pages
+set of routes is for the REST API (documented in the [[Design]] page). The second set of routes defines the routes for the front end pages. The backend uses the Jinja2 template framework included with Flask to populate the front end template pages
 with data from the database. This templating system will be replaced with an Angularjs implementation of the front end in phase 2.
 
 ### Flask Sqlalchemy
