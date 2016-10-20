@@ -6,9 +6,19 @@ Amazon has its own tutorial [here](http://docs.aws.amazon.com/AWSEC2/latest/User
 
 # Setting up the environment
 Once the instance is created, several dependencies need to be installed to the OS.
-First, run:
+First, install the Apache WebServer:
 ```
 $ sudo apt-get update
 $ sudo apt-get install apache2
 $ sudo apt-get install libapache2-mod-wsgi
 ```
+
+Next, install pip and python flask libraries:
+```
+$ sudo apt-get install python-pip
+$ sudo pip install flask
+$ sudo pip install flask_sqlalchemy
+$ sudo pip install flask_script
+```
+
+Next we'll install the database
