@@ -13,6 +13,11 @@ $ sudo apt-get install apache2
 $ sudo apt-get install libapache2-mod-wsgi
 ```
 
+Next, install git:
+```
+$ sudo apt-get install git
+```
+
 Next, install pip and python flask libraries:
 ```
 $ sudo apt-get install python-pip
@@ -78,3 +83,29 @@ Then restart the apache webserver:
 ```
 sudo apachectl restart
 ```
+This finishes the environment configuration.
+
+# Clone Repo and load SQL dump file
+clone the repository to the directory of your choice, the directory you choose will be referred to has `$DIR` in the rest
+of the documentation
+```
+$ git clone https://github.com/cs373gc-fall-2016/spartify $DIR
+```
+
+Next create a symbolic link from the apache webserver to the directory:
+```
+$ sudo ln -sT $DIR /var/www/html/$DIR
+```
+
+Next, load the dump file:
+```
+$ cd $DIR
+$ psql opensourcery < dump.sql
+```
+
+Finally restart the apache webserver again:
+```
+sudo apachectl restart
+```
+
+This finishes the setup. The website should now be accessible though the EC2 instance's public domain name.
