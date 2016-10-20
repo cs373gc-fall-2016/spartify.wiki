@@ -16,7 +16,7 @@ In accordance with our vision for OpenSourcery's [front end ](https://github.com
 
 ## Documentation
 ### Apiary
-We used Apiary for documentation on the endpoints that users would hit when using OpenSourcery. Apiary provides an easy-to-write and easy-to-read platform for describing the nature of the requests required to bring the user the information they seek. Since our data will be scraped from at least the GitHub API and we won't have user accounts, most of these calls wind up being GET requests, as no user-mandated changes to the database should be made.
+[Apiary](https://apiary.io/) is an API documentation web service that supports editing in browser as well as Github Integration. These features make collaboration on API design very smooth and enjoyable. Apiary was used for by our team to document the REST API of the site.
 
 ## Back end
 ### Flask
