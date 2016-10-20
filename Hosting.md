@@ -74,4 +74,7 @@ WSGIScriptAlias / /var/www/html/flaskapp/flaskapp.wsgi
     Allow from all
 </Directory>
 ```
-$ 
+Then restart the apache webserver:
+```
+sudo apachectl restart
+```
