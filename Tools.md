@@ -13,7 +13,7 @@ In accordance with our vision for OpenSourcery's [front end ](https://github.com
 
 ## Testing
 ### Travis-CI
-[Travis-CI](https://travis-ci.org/) is a free web based continuous integration service. Travis-CI supports Github integration making it very easy to get up and running with continuous integration. Our team uses Travis-CI to run our unit test after every commit to our repository. 
+[Travis-CI](https://travis-ci.org/) is a free web based continuous integration service. Travis-CI supports Github integration making it very easy to get up and running with continuous integration. Our team uses Travis-CI to run our unit tests after every commit to our repository. 
 
 ## Hosting 
 ### Namecheap
