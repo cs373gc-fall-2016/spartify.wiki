@@ -54,31 +54,10 @@ $ psql opensourcery
 opensourcery# GRANT SELECT ON ALL TABLES IN SCHEMA public TO "www-data";
 opensourcery#\q
 ```
-
-
-next, execute the following (the dump file is in the repo):
-```
-$ psql opensourcery < dump.sql
-```
-
-That will import the data to the database and the database is now setup.
-
-On ubuntu you need to install the following:
+Next, install psycopg2 libary:
 ```
 $ sudo apt-get update
 $ sudo apt-get install python-psycopg2
 ```
 
-Then use pip to install psycog libary:
-```
-pip install psycopg2
-```
-
-Also load the requirements file.
-```
-$sudo pip install flask
-$sudo pip install flask_sqlalchemy
-$sudo pip install flask_script
-```
-
-These are the dependencies needed to run the application
+These are the dependencies needed to run the application.
