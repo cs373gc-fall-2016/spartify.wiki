@@ -47,7 +47,7 @@ vernacular for creating and setting up tables.
 
 ## Front end
 ### Jquery
-We use the [Jquery](https://jquery.com/) javascript library for both our own custom frontend javascript code, as well as dependency for our other front end libraries such Bootstrap and Datatables.
+We use the [Jquery](https://jquery.com/) javascript library for both our own custom frontend javascript code, as well as a dependency for our other front end libraries such Bootstrap and Datatables.
 
 ### BootStrap
 We use the [Bootstrap](http://getbootstrap.com/) CSS/javascript framework for designing the look and feel of the site. Bootstrap comes with a lot of styling functionality that would be tedious to implement by hand. It enables fast and efficient implementation of web user interfaces.
