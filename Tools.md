@@ -7,6 +7,10 @@ In accordance with our vision for OpenSourcery's [front end ](https://github.com
 ### GitHub
  Hosts our repo and this very wiki. We're using GitHub's developer API to scrape the data we're using to provide the OpenSourcery service.
 
+## Testing
+### Travis-CI
+[Travis-CI](https://travis-ci.org/) is a free web based continuous integration service. Travis-CI supports Github integration making it very easy to get up and running with continuous integration. Our team uses Travis-CI to run our unit test after every commit to our repository. 
+
 ## Hosting 
 ### Namecheap
 [Namecheap.com](https://www.namecheap.com/) allowed us to acquire our .me domain at no cost. It also provides a minimal DNS registry service that allowed us to supply the Amazon Route 53 DNS server names for routing.
