@@ -1,4 +1,4 @@
-In accordance with our vision for OpenSourcery's [front end ](https://github.com/cs373gc-fall-2016/spartify/wiki/Front-end) and [back end](https://github.com/cs373gc-fall-2016/spartify/wiki/Back-end), we applied these technologies to get our site up and running.
+In accordance with our vision for OpenSourcery's [front end ](https://github.com/cs373gc-fall-2016/spartify/wiki/Front-end) and [back end](https://github.com/cs373gc-fall-2016/spartify/wiki/Back-end), we used the following tools to get our site up and running.
 
 ## Source control
 ### Git
