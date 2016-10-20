@@ -11,7 +11,7 @@ $ python
 >>> import db from backend
 >>> db.create_all() 
 ```
-This creates the tables in the database which is very convenient as it save time from having to learn a specific DBMS
+This creates the tables in the database which is very convenient as it save time from having to learn a specific DBMS's
 vernacular for creating and setting up tables.
 
 # Flask
