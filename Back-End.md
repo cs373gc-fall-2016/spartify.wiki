@@ -10,7 +10,7 @@ The backend uses the flask_sqlalchemy libary to construct the various model clas
 $ python
 >>> import db from backend
 >>> db.create_all() 
-
+```
 This creates the tables in the database which is very convenient as it save time from having to learn a specific DBMS
 vernacular for creating and setting up tables.
 
