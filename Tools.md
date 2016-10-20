@@ -53,7 +53,7 @@ We use the [Jquery](https://jquery.com/) javascript library for both our own cus
 We use the [Bootstrap](http://getbootstrap.com/) CSS/javascript framework for designing the look and feel of the site. Bootstrap comes with a lot of styling functionality that would be tedious to implement by hand. It enables fast and efficient implementation of web user interfaces.
 
 ### Datatables
-We use the [Datables](https://datatables.net/) jQuery plugin for our tables. This plugin gives a lot of table functionality for free such as sorting column, searching the table, pagination, as well as a whole host of other functionality one might conceive of wanting from a table. We also use Datables optional Bootstrap plugin to make sure our tables have the same look and feel as the rest of the site.
+We use the [Datables](https://datatables.net/) jQuery plugin for our tables. This plugin gives a lot of table functionality for free such as sorting columns, searching tables, table pagination, as well as a whole host of other functionality one might conceive of wanting from a table. We also use Datables optional Bootstrap plugin to make sure our tables have the same look and feel as the rest of the site.
 
 ### AngularJS 2
 [Angular](https://angular.io/) encourages modularized application design through the separation of view and controller logic. Additionally, Angular provides us an intuitive API to make API calls to the GitHub API and our own backend.
