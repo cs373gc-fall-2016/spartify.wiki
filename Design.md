@@ -5,7 +5,7 @@ that the API would return the data in JSON format as  it is standard and highly 
 The site has 4 main categories of data, Companies, Projects, Contributors, and Languages. The REST API exposes endpoints to get a list of all entries for each category as well as endpoints to get a specific entry for each category.
 
 #Major design choices
-It should be noted that in our data model, Projects, Contributors, Companies, Languages, are all related. Projects are related to companies, contributors, and languages. Contributors are related to Companies and Projects. Etc. In fact many of these relationships are many-to-many relationships. The full documentation of the data model and its relationships can be found here [Models].
+It should be noted that in our data model, Projects, Contributors, Companies, Languages, are all related. Projects are related to companies, contributors, and languages. Contributors are related to Companies and Projects. Etc. In fact many of these relationships are many-to-many relationships. The full documentation of the data model and its relationships can be found here [[Models]].
 The first major design choice was whether an entry for a project would
 
 The specifis of the API itself are documented here : [http://docs.opensorcery.apiary.io/](http://docs.opensorcery.apiary.io/)
