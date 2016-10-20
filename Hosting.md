@@ -111,4 +111,4 @@ sudo apachectl restart
 This finishes the setup. The website should now be accessible though the EC2 instance's public domain name.
 
 # Getting Our Domain Name
-After [registering for an account on namecheap.com](https://www.namecheap.com/), we simply followed the site's instructions for registering our domain. Afterward, we configured the DNS to point to our AWS servers with their domain management interface.
+After [registering for an account on namecheap.com](https://www.namecheap.com/), we simply followed the site's instructions for registering our domain. Afterward, we configured the DNS to point to our AWS servers with their [domain management interface](https://ap.www.namecheap.com/).
