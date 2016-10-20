@@ -22,7 +22,7 @@ We used Apiary for documentation on the endpoints that users would hit when usin
 ### Flask
 The back end uses flask to create the various routes. The are two sets of routes implemented at the moment. The first
 set of routes is for the REST API (documented in the [[Design]] page). The second set of routes defines is used for the front end pages. The backend uses the Jinja2 template framework included with Flask to poplate the front end template pages
-with data from the database. This templating system will be placed with an Angularjs implementation of the front end in phase 2.
+with data from the database. This templating system will be replaced with an Angularjs implementation of the front end in phase 2.
 
 ## Database
 ### Flask Sqlalchemy
