@@ -5,7 +5,7 @@ set of routes is for the REST API (documented in the [[Design]] page). The secon
 with data from the database. This templating system will be placed with an Angularjs implementation of the front end in phase 2.
 
 # Flask Sqlalchemy
-The backend uses the flask_sqlalchemy libary to construct the various model classes. This framework allows  the use of the models as a database schema and create the database tables using the models. This is done as follows from the project directory:
+The backend uses the flask_sqlalchemy libary to construct the various model classes. This framework allows  the use of the models as a database schema and creates the database tables using the models. This is done as follows from the project directory:
 ```
 $ python
 >>> import db from backend
