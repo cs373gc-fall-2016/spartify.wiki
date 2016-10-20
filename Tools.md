@@ -2,10 +2,10 @@ In accordance with our vision for OpenSourcery's [front end ](https://github.com
 
 ## Source control
 ### Git
- Everyone's favorite source control software. Well, almost everyone.
+(Git)(https://git-scm.com/) is a free and open source distributed version control system designed to handle everything from small to very large projects with speed and efficiency. Our team uses git for both its convenience and its widespread use as an industry standard version control system.
 
 ### GitHub
- Hosts our repo and this very wiki. We're using GitHub's developer API to scrape the data we're using to provide the OpenSourcery service.
+[Github](https://github.com) is a web hosting service for git projects. Github supports a wide array of integration  features with other software development tools, and also many collaboration features such the ability to review code before it gets merged.
 
 ## Testing
 ### Travis-CI
