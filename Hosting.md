@@ -61,3 +61,17 @@ $ sudo apt-get install python-psycopg2
 ```
 
 These are the dependencies needed to run the application.
+
+Next we need to configure the apache webserver so work with flask. Open the configuration file located at /etc/apache2/sites-enabled/000-default.conf, add the following block just after the DocumentRoot /var/www/html line:
+```
+WSGIDaemonProcess flaskapp threads=5
+WSGIScriptAlias / /var/www/html/flaskapp/flaskapp.wsgi
+
+<Directory flaskapp>
+    WSGIProcessGroup flaskapp
+    WSGIApplicationGroup %{GLOBAL}
+    Order deny,allow
+    Allow from all
+</Directory>
+```
+$ 
