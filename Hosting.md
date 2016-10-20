@@ -35,7 +35,7 @@ Then restart the psql server:
 $sudo /etc/init.d/postgresql restart
 ```
 
-Create a super user(I recommend an empty password, its not secure but should be fine for a dev environment):
+Create a super user:
 ```
 $ sudo -u postgres createuser --superuser $USER
 $ sudo -u postgres psql
@@ -46,6 +46,15 @@ Create database named 'opensourcery' on linux this can be done as follows:
 ```
 $ sudo -u postgres createdb opensourcery
 ```
+
+Create 'www-data' user and give it access to the opensourcery database:
+```
+$ sudo -u postgres createuser www-data
+$ psql opensourcery
+opensourcery# GRANT SELECT ON ALL TABLES IN SCHEMA public TO "www-data";
+opensourcery#\q
+```
+
 
 next, execute the following (the dump file is in the repo):
 ```
