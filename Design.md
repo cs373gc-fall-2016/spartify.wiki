@@ -1,11 +1,11 @@
 #REST API
-The REST API was design with two goals in mind. First, to expose the sites data in a convenient and useful way. Second, to be an API that would be easy to use when implementing the sites front end (using Angularjs). To that end, it was decided
-that the API would return the data in JSON format as  it is a standard and highly used data interchange format as well as being perfect for use in implementing an Angularjs front end.
+The REST API was design with two goals in mind. First, to expose the site's data in a convenient and useful way. Second, to be an API that would be easy to use when implementing the site's front end (using Angularjs). To that end, it was decided
+that the API would return the data in JSON format as it is a standard and highly used data interchange format as well as being perfect for use in implementing an Angularjs front end.
 
-The site has 4 main categories of data, Companies, Projects, Contributors, and Languages. The REST API exposes endpoints to get a list of all entries for each category as well as endpoints to get a specific entry for each category.
+The site has 4 main categories of data: Companies, Projects, Contributors, and Languages. The REST API exposes endpoints to get a list of all entries for each category as well as endpoints to get a specific entry for each category.
 
 #Major design choices
-It should be noted that in our data model, Projects, Contributors, Companies, Languages, are all related. Projects are related to companies, contributors, and languages. Contributors are related to Companies and Projects. Etc. In fact many of these relationships are many-to-many relationships. This is a sufficent explanation of the data model to explain the various design decisions, but the full documentation of the data model and its relationships can be found on the [[Models]] page if more detail is desired.
+It should be noted that in our data model, Projects, Contributors, Companies, Languages, are all related. Projects are related to companies, contributors, and languages. Contributors are related to Companies and Projects, and so on. In fact many of these relationships are many-to-many relationships. This is a sufficient explanation of the data model to explain the various design decisions, but the full documentation of the data model and its relationships can be found on the [[Models]] page if more detail is desired.
 
 The first major design choice was whether an entry for a specific item (project, contributor, company, language) should  include how it's related to the other categories in addition to its own attributes, or if it should just include its own attributes without the relationships. We ultimately decided that the utility of the API would be expanded if the relationships were included as one could imagine someone query for a project and then be interested in who contributed to that project. Including the relationships would also make implementing the Angularjs front end much easier.
 
