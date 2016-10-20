@@ -1,5 +1,9 @@
 In accordance with our vision for OpenSourcery's [front end ](https://github.com/cs373gc-fall-2016/spartify/wiki/Front-end) and [back end](https://github.com/cs373gc-fall-2016/spartify/wiki/Back-end), we used the following tools to get our site up and running.
 
+## Collaboration
+### Slack
+[Slack](https://slack.com/) is a web based chat application which has integration features with TravisCI, GitHub, and many other software development tools. The web based nature of Slack helped our team keep in constant collaboration with each other.
+
 ## Source control
 ### Git
 [Git](https://git-scm.com/) is a free and open source distributed version control system designed to handle everything from small to very large projects with speed and efficiency. Our team uses git for both its convenience and its widespread use as an industry standard version control system.
