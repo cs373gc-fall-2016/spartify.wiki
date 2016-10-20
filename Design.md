@@ -1,1 +1,2 @@
-(fill in here)
+#REST API
+The REST API was design with two goals in mind. First, to expose the sites data in a convenient and useful way. Second, to be an API that would be easy to use when implementing the sites front end (using Angularjs).
