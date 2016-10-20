@@ -42,7 +42,7 @@ $ sudo -u postgres psql
 postgres=# \password $USER
 ```
 
-Create database named 'opensourcery' on linux this can be done as follows:
+Create database named 'opensourcery':
 ```
 $ sudo -u postgres createdb opensourcery
 ```
