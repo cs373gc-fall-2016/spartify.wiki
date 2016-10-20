@@ -2,7 +2,7 @@ In accordance with our vision for OpenSourcery's [front end ](https://github.com
 
 ## Collaboration
 ### Slack
-[Slack](https://slack.com/) is a web based chat application which has integration features with TravisCI, GitHub, and many other software development tools. The web based nature of Slack helped our team keep in constant collaboration with each other.
+[Slack](https://slack.com/) is a web based chat application with integration features for TravisCI, GitHub, and many other software development tools. The web based nature of Slack helped our team keep in constant collaboration with each other.
 
 ## Source control
 ### Git
