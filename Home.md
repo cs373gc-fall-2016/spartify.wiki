@@ -8,8 +8,13 @@ OpenSourcery is a service that provides details on companies, contributors, proj
 
 # Members
 Brian Bechtel : [https://github.com/lock14](https://github.com/lock14)
+
 Carlos Treviño : [https://github.com/carlostrevino](https://github.com/carlostrevino)
+
 Jack Jiang : [https://github.com/jack0lantern](https://github.com/jack0lantern)
+
 Cindy Wu : [https://github.com/cindywu2018](https://github.com/cindywu2018)
+
 Raghav Rajvanshy : [https://github.com/rajvanshyr](https://github.com/rajvanshyr)
+
 Vlad Manoylo : [https://github.com/imporia](https://github.com/imporia)
