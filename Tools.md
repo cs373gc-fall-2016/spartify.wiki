@@ -16,7 +16,7 @@ In accordance with our vision for OpenSourcery's [front end ](https://github.com
 
 ## Documentation
 ### Apiary
-[Apiary](https://apiary.io/) is an API documentation web service that supports editing in browser as well as Github Integration. These features make collaboration on API design very smooth and enjoyable. Apiary was used for by our team to document the REST API of the site.
+[Apiary](https://apiary.io/) is an API documentation web service that supports editing in the browser as well as Github Integration. These features make collaboration on API design very smooth and enjoyable. Apiary was used for by our team to document the REST API of the site.
 
 ## Back end
 ### Flask
