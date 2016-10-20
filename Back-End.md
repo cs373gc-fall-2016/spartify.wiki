@@ -1,4 +1,4 @@
-The back end is implmented using the Flask micro framework for python along with flask_sqlalchemy libary and PostgreSQL. 
+The back end is implmented using the Flask micro framework for Python along with flask_sqlalchemy libary and PostgreSQL. 
 # Flask
 The back end uses flask to create the various routes. The are two sets of routes implemented at the moment. The first
 set of routes is for the REST API (documented in the [[Design]] page). The second set of routes defines is used for the front end pages. The backend uses the Jinja2 template framework included with Flask to poplate the front end template pages
