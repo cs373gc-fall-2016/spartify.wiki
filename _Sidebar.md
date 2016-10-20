@@ -1,4 +1,4 @@
-* [[Home]]
+* [[Title]]
 * [[Introduction]]
 * [[Design]]
 * [[Front-End]]
