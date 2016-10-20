@@ -36,7 +36,7 @@ This creates the tables in the database which is very convenient as it save time
 vernacular for creating and setting up tables.
 
 ### PostgreSQL
-PostgreSQL is used as the DBMS for the backend. As mentioned above apart from installing PostgreSQL not much work is needing in setting up the database as flask_sqlalchemy takes care of most of the work.
+PostgreSQL is used as the DBMS for the backend. As mentioned above, apart from installing PostgreSQL itself, not much work is needing in setting up the database as flask_sqlalchemy takes care of most of the work.
 
 ## Front end
 ### BootStrap
