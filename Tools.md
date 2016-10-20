@@ -41,3 +41,12 @@ vernacular for creating and setting up tables.
 PostgreSQL is used as the DBMS for the backend. As mentioned above apart from installing PostgreSQL not much work is needing in setting up the database as flask_sqlalchemy takes care of most of the work.
 
 # Front end
+
+## BootStrap
+We [downloaded bootstrap ](http://getbootstrap.com/) to the /statis/js directory in our repository.
+
+## AngularJS 2
+We haven't done this yet. Angular encourages modularized application design through the separation of view and controller logic. Additionally, Angular provides us an intuitive API to make API calls to the GitHub API and our own backend.
+
+## ReactJS
+We haven't done that yet. 
