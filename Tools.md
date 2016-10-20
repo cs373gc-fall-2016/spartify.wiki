@@ -28,7 +28,7 @@ In accordance with our vision for OpenSourcery's [front end ](https://github.com
 
 ## Back end
 ### Flask
-The back end uses flask to create the various routes. The are two sets of routes implemented at the moment. The first
+The back end uses [Flask](http://flask.pocoo.org/) to create the various routes. The are two sets of routes implemented at the moment. The first
 set of routes is for the REST API (documented in the [[Design]] page). The second set of routes defines is used for the front end pages. The backend uses the Jinja2 template framework included with Flask to populate the front end template pages
 with data from the database. This templating system will be replaced with an Angularjs implementation of the front end in phase 2.
 
@@ -43,7 +43,7 @@ This creates the tables in the database which is very convenient as it save time
 vernacular for creating and setting up tables.
 
 ### PostgreSQL
-PostgreSQL is used as the DBMS for the backend. As mentioned above, apart from installing PostgreSQL itself, not much work is needing in setting up the database as flask_sqlalchemy takes care of most of the work.
+[PostgreSQL](https://www.postgresql.org/) is used as the DBMS for the backend. As mentioned above, apart from installing PostgreSQL itself, not much work is needing in setting up the database as flask_sqlalchemy takes care of most of the work.
 
 ## Front end
 ### Jquery
