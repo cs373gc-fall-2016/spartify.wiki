@@ -48,7 +48,7 @@ We use the [Bootstrap](http://getbootstrap.com/) CSS/javascript frame work for d
 We use the [Datables](https://datatables.net/) jQuery plugin for our tables. This plugin gives a lot of table functionality for free such as sorting column, searching the table, pagination, as well as a whole host of other functionality one might conceive of wanting from a table. We also use Datables optional Bootstrap plugin to make sure our tables have the same look and feel as the rest of the site.
 
 ### AngularJS 2
-We haven't done this yet. Angular encourages modularized application design through the separation of view and controller logic. Additionally, Angular provides us an intuitive API to make API calls to the GitHub API and our own backend.
+We haven't done this yet. [Angular](https://angular.io/) encourages modularized application design through the separation of view and controller logic. Additionally, Angular provides us an intuitive API to make API calls to the GitHub API and our own backend.
 
 ### ReactJS
 We haven't done that yet. 
