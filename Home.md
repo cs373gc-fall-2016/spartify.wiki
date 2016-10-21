@@ -4,7 +4,7 @@ This repository is the final project for CS373 Software Engineering at the Unive
 
 Our group has chosen to implement a website called OpenSourcery that tracks open source projects.
 
-OpenSourcery is a service that provides details on companies, contributors, projects, and languages involved in various open source projects.
+[OpenSourcery](http://opensourcery.me) is a service that provides details on companies, contributors, projects, and languages involved in various open source projects.
 
 # Members
 Brian Bechtel : [https://github.com/lock14](https://github.com/lock14)
