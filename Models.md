@@ -1,4 +1,4 @@
-![UML](http://yuml.me/2976e296.png)
+![UML](http://yuml.me/21f8d720)
 
 Logical model of the entities we are relating
 
