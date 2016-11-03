@@ -8,4 +8,5 @@ First of all, we chose Project, Company, Contributor, and Language as our four d
 ##Project Attributes
 We created an attribute called ID to be the primary key in a Project table because it unique identifies one project from the others (there will be no two projects that share the same ID) and the ID will never change. Next, we also created name and url attributes in Project that are representative of a Project. 
 
+To be continued...
 [UML](https://github.com/cs373gc-fall-2016/spartify/blob/master/OpenSourcery.pdf)
