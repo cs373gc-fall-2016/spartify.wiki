@@ -33,7 +33,7 @@ $ sudo apt-get install postgresql postgresql-contrib
 ```
 Change every instance of 'md5' to 'trust in the following config file:
 ```
-$ sudo vim /etc/postgresql/9.5/main/pg_hba.conf
+$ sudo sed -i s/md5/trust/ /etc/postgresql/9.5/main/pg_hba.conf
 ```
 Then restart the psql server:
 ```
