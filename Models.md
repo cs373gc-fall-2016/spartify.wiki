@@ -3,10 +3,21 @@
 Logical model of the entities we are relating
 
 #Four Main Models
-First of all, we chose Project, Company, Contributor, and Language as our four data models because they are all necessary to create an open source project. The Project represents the open source repository itself; the Company is the organization in which the open source project is created by; the Contributor represents a list of people who worked on the open source; and finally the Language model is the list of languages that the open source project is written in.
+First of all, we chose Project, Language, Contributor, and Company as our four data models because they are all necessary to create an open source project. The Project represents the open source repository itself; the Company is the organization in which the open source project is created by; the Contributor represents a list of people who worked on the open source; and finally the Language model is the list of languages that the open source project is written in.
 
 ##Project Attributes
-We created an attribute called ID to be the primary key in a Project table because it unique identifies one project from the others (there will be no two projects that share the same ID) and the ID will never change. Next, we also created name and url attributes in Project that are representative of a Project. 
+We created an attribute called ID to be the primary key in a Project table because it unique identifies one project from the others (there will be no two projects that share the same ID) and the ID will never change. Next, we also created name and url attributes in Project that are representative of a Project. The name and url can also serve as the candidate keys for the Project model. Finally, we decided to include other features of a Project such as the creation date, its description, and whether or not it is private on GitHub. Each of the attributes plays a role in shaping the Project model.
+
+##Language Attributes
+A project can be written in multiple languages. Therefore, we created a second model named Language. The Language's primary key is also its ID. The name attribute represents the name of the language, serving as a candidate key. Thus, it makes sense that in the Language model, the super key is {ID, name}. Additionally, the model would not be complete without a description, a type (functional or compiled), and when it first appeared because they are useful information to know about a language. All in all, those attributes make up a Language and make our table feel more robust.
+
+##Contributor Attributes
+Of course, a project cannot be done without contributors. The third model in our website is Contributor. The primary key is once again, the ID that is non-repeated and unique to every contributor. Just like Language, it has a name attribute for a candidate key, but a Contributor also has an email address attribute that combined with others {ID, name, email} will form the super key. What else can we know about a Contributor? We know its url (GitHub user link), its avatar_url (GitHub profile picture), and the location of the contributor. Quite interesting features.
+
+##Company Attributes
+Finally, who created those open source projects? Logically, we created a fourth model called Company to answer that question. In the Company model, we have its ID as the primary key for easy identification and tracking, the name as the candidate key. A Company also needs a contact information just like a Contributor, so we included an email attribute and an url that users can look up. Finally, we added the avatar_url to show the company logos and a description attribute to inform the user more information about this model.
 
 To be continued...
+
+
 [UML](https://github.com/cs373gc-fall-2016/spartify/blob/master/OpenSourcery.pdf)
