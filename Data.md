@@ -9,4 +9,4 @@ Once we had all the data in our .tsv files, we imported the data into our Databa
 
 Once we were happy with our data we created a dump.sql file of our database so that we could easily transport our database data between machines.
 
-If you are curious, you can see examine our .tsv files in the [/data](https://github.com/cs373gc-fall-2016/spartify/data) directory of the project, and you can examine the code of our scraper [here](https://github.com/lock14/github_scaper).
+If you are curious, you can see examine our .tsv files in the [/data](https://github.com/cs373gc-fall-2016/spartify/tree/master/data) directory of the project, and you can examine the code of our scraper [here](https://github.com/lock14/github_scaper).
