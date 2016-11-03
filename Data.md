@@ -5,7 +5,7 @@ There were many possible ways we could have collected the data. Since we were on
 
 For Languages, we first threw out any languages that were not proper programming languages or at least close to it (things like HTML, XML, etc.). This brought the number of languages down from about 200 to 100. For the 100 languages we kept we needed to collect the other attribute data by hand as Github's API only gave us the name and which projects the language was used in. To collect these other pieces of data we mainly used Wikipedia's page for the specific language in question. There were one or two languages that even Wikipedia did not have good information on, and this required us to go to research the language more heavily in order to find out the necessary pieces of data. For these rare cases would usually be  able find a website run by the languages creators that held the information we needed.
 
-Once we had all the data in our .tsv files, we imported the data into our Database. We noticed that the data needed to be refined a little, for example we noticed some contributors had bogus location data (such as weired UTF characters), Thankfully there were not many and we throughout all location data that did not reflect a real world location.
+Once we had all the data in our .tsv files, we imported the data into our Database. We noticed that the data needed to be refined a little, for example we noticed some contributors had bogus location data (such as weired UTF characters), Thankfully there were not many and we threw out all such bogus data.
 
 Once we were happy with our data we created a dump.sql file of our database so that we could easily transport our database data between machines.
 
