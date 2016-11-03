@@ -17,7 +17,10 @@ Of course, a project cannot be done without contributors. The third model in our
 ##Company Attributes
 Finally, who created those open source projects? Logically, we created a fourth model called Company to answer that question. In the Company model, we have its ID as the primary key for easy identification and tracking, the name as the candidate key. A Company also needs a contact information just like a Contributor, so we included an email attribute and an url that users can look up. Finally, we added the avatar_url to show the company logos and a description attribute to inform the user more information about this model.
 
-To be continued...
+##Types of attributes
+Why did we choose the ID to be an integer? It makes the most sense because we just need a non-negative real integer to track the IDs, and there is no need for precision because we will not run out of real numbers. We made name, email, and url attributes to be strings because strings are very easy to parse and identify. The descriptions are also strings because that is the most logical type to use and readable to users. Finally, the creation date attribute for the Project is of Date type to ensure consistency among the Date format. It's easy to write dates in different string formats like "mm-dd-yyyy" or "mm/dd/yyyy" or even "dd-mm-yyyy" if you like the Chinese way of recording dates. As evident, it will be hard to parse a creation date if there is no fixed format.
 
+##Relationship Among The Models
+All models are related to each other in some way. For example, a Project has multiple Contributors, which have company membership to some Companies. A Project also has one or more multiple language usage, which has one or more paradigms. For a more detailed explanation of our design, check out the [[Design]] page.
 
 [UML](https://github.com/cs373gc-fall-2016/spartify/blob/master/OpenSourcery.pdf)
