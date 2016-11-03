@@ -4,10 +4,7 @@ that the API would return the data in JSON format as it is a standard and highly
 
 The site has 4 main categories of data: Companies, Projects, Contributors, and Languages. The REST API exposes endpoints to get a list of all entries for each category as well as endpoints to get a specific entry for each category.
 
-#Database Models and Major Design Choices For Those Models
-
-First of all, we chose Project, Company, Contributor, and Language as our four data models because they are all necessary to create an open source project. The Project represents the open source repository itself; the Company is the organization in which the open source project is created by; the Contributor represents a list of people who worked on the open source; and finally the Language model is the list of languages that the open source project is written in.
-
+#Major Design Choices
 It should be noted that all of our data models are related to each other. Projects are related to Companies, Contributors, and Languages. Contributors are related to Companies and Projects, and so on. In fact, many of these relationships are many-to-many relationships. This is a sufficient explanation of the data model to explain the various design decisions, but the full documentation of the data model and its relationships can be found on the [[Models]] page for more details.
 
 The first major design choice was whether an entry for a specific item (Project, Contributor, Company, Language) should  include how it's related to the other categories in addition to its own attributes, or if it should just include its own attributes without the relationships. We ultimately decided that the utility of the API would be expanded if the relationships were *included* as one could imagine someone query for a Project and then be interested in who contributed to that project. Including the relationships would also make implementing the Angularjs front end much easier.
