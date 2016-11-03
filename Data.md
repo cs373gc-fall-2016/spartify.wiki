@@ -1,2 +1,2 @@
 #Scraping the Data
-We us the [Github v3 REST API](https://developer.github.com/v3/)
+We us the [Github v3 REST API](https://developer.github.com/v3/) to scrape most of our data. We needed four major categories of data from Github, Companies, Projects, Contributors, and Languages (details on the specifics of these categories on the  [[Models]] page). 
