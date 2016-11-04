@@ -11,8 +11,8 @@ We created an attribute called ID to be the primary key in the Project table bec
 ##Language Attributes
 For the language model we also created an ID attribute so we could uniquely identify the different languages easily. The other pieces of data that we wanted to track for a programming language were its name (what is it called), its creator(s), whether it was a compiled or interpreted language, when the language first appeared (when did it first start being used), and a description. Again, we felt that these attributes were general enough to keep our data model flexible for future expansion.
 
-##Paradigm
-We wanted to track language paradigms as well. Since a language could have multiple paradigms we decided to to break this off as a separate model. A paradigm only has an ID and a name. The paradigm represents a programming paradigm such as object-oriented, function, etc.
+###Paradigm
+We wanted to track language paradigms as well. Since a language could have multiple paradigms we decided to to break this off as a separate model. Thus its not one of our primary models, but it is technically a separate model and so we diagrammed it as such. A paradigm only has an ID and a name. The paradigm represents a programming paradigm such as object-oriented, function, etc.
 
 ##Contributor Attributes
 For the Contributor model we also created an ID attribute so we could uniquely identify the different contributors easily.
