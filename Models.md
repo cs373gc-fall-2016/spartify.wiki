@@ -31,8 +31,6 @@ A project can have many contributors and a contributor can participate in many p
 
 A project can use many languages and a language can be used in many projects. Therefore the relationship between projects and contributors is many-to-many. Since this is a many-to-many relationship we needed to create a join table, which we called LanguageUsage, that associates projects and languages.
 
-A language can implement many paradigms and a paradigm can be implemented in many languages. Therefore the relationship between languages and paradigms is many-to-many. Since this is a many-to-many relationship we needed to create a join table, which we called LanguageUsage, that associates projects and languages.
+A language can implement many paradigms and a paradigm can be implemented in many languages. Therefore the relationship between languages and paradigms is many-to-many. Since this is a many-to-many relationship we needed to create a join table, which we called ParadigmsUsed, that associates projects and paradigms.
 
-All models are related to each other in some way. For example, a Project has multiple Contributors, which have company membership to some Companies. A Project also has one or more multiple language usage, which has one or more paradigms. For a more detailed explanation of our design, check out the [[Design]] page.
-
-[UML](https://github.com/cs373gc-fall-2016/spartify/blob/master/OpenSourcery.pdf)
+These are the basic relationships between our different models. For a description of how our data model impacted the design of our API check out the [[Design]] page.
