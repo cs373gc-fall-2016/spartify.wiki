@@ -25,7 +25,13 @@ For the other attributes we wanted to track a companies name (how they are ident
 ##Relationship Among The Models
 A company can own many projects whereas a project can be owned by only one company. Therefore the relationship between companies and projects is one-to-many.
 
-A company can have many member contributors and a contributor can be a member of many companies. Therefore the relationship between companies and contributors is many-to-many. Since this is a many-to-many relationship we needed to create a join table, which we called company_membership, that associates companies and contributors.
+A company can have many member contributors and a contributor can be a member of many companies. Therefore the relationship between companies and contributors is many-to-many. Since this is a many-to-many relationship we needed to create a join table, which we called CompanyMembership, that associates companies and contributors.
+
+A project can have many contributors and a contributor can participate in many projects. Therefore the relationship between projects and contributors is many-to-many. Since this is a many-to-many relationship we needed to create a join table, which we called ProjectParticipation, that associates companies and contributors.
+
+A project can use many languages and a language can be used in many projects. Therefore the relationship between projects and contributors is many-to-many. Since this is a many-to-many relationship we needed to create a join table, which we called LanguageUsage, that associates projects and languages.
+
+A language can implement many paradigms and a paradigm can be implemented in many languages. Therefore the relationship between languages and paradigms is many-to-many. Since this is a many-to-many relationship we needed to create a join table, which we called LanguageUsage, that associates projects and languages.
 
 All models are related to each other in some way. For example, a Project has multiple Contributors, which have company membership to some Companies. A Project also has one or more multiple language usage, which has one or more paradigms. For a more detailed explanation of our design, check out the [[Design]] page.
 
