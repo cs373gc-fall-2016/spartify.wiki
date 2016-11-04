@@ -23,14 +23,19 @@ For the Company model we also created an ID attribute so we could uniquely ident
 For the other attributes we wanted to track a companies name (how they are identified), their email (how to contact them), their url (where is there profile located), their avatar url (an image that represents the company), and a description. Again, we felt that these attributes were general enough to keep our data model flexible for future expansion.
 
 ##Relationship Among The Models
+####Company to Project
 A company can own many projects whereas a project can be owned by only one company. Therefore the relationship between companies and projects is one-to-many.
 
+####Company to Contributor
 A company can have many member contributors and a contributor can be a member of many companies. Therefore the relationship between companies and contributors is many-to-many. Since this is a many-to-many relationship we needed to create a join table, which we called CompanyMembership, that associates companies and contributors.
 
+####Project to Contributor
 A project can have many contributors and a contributor can participate in many projects. Therefore the relationship between projects and contributors is many-to-many. Since this is a many-to-many relationship we needed to create a join table, which we called ProjectParticipation, that associates companies and contributors.
 
+####Project to Language
 A project can use many languages and a language can be used in many projects. Therefore the relationship between projects and contributors is many-to-many. Since this is a many-to-many relationship we needed to create a join table, which we called LanguageUsage, that associates projects and languages.
 
+####Language to Paradigm
 A language can implement many paradigms and a paradigm can be implemented in many languages. Therefore the relationship between languages and paradigms is many-to-many. Since this is a many-to-many relationship we needed to create a join table, which we called ParadigmsUsed, that associates projects and paradigms.
 
 These are the basic relationships between our different models. For a description of how our data model impacted the design of our API check out the [[Design]] page.
