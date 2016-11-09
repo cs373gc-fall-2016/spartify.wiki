@@ -38,7 +38,15 @@ estimate: 8
 
 actual: 
 
-* Backend: Multi Term Search (OR)
+* Backend: Single Term search
+
+description: 
+
+estimate: 5
+
+actual: 
+
+* Frontend: Search Results page, display results
 
 description: 
 
@@ -54,7 +62,7 @@ estimate: 3
 
 actual: 
 
-* Frontend: Search Results page, display results
+* Backend: Multi Term Search (OR)
 
 description: 
 
@@ -63,14 +71,6 @@ estimate: 8
 actual: 
 
 * Backend: Multi Term Search (AND)
-
-description: 
-
-estimate: 5
-
-actual: 
-
-* Backend: Single Term search
 
 description: 
 
