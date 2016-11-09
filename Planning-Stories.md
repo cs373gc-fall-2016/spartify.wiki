@@ -22,14 +22,6 @@ estimate: 13
 
 actual: 
 
-* Quotes to make single term search for multiple keywords
-
-description: 
-
-estimate: 5
-
-actual: 
-
 * Make Pretty Splash Page
 
 description: 
@@ -78,18 +70,10 @@ estimate: 5
 
 actual: 
 
-* Frontend: Search Results page, bold search keywords in results
+* Quotes to make single term search for multiple keywords
 
 description: 
 
-estimate: 3
-
-actual: 
-
-* Frontend: Search Results page, paginate the results
-
-description: 
-
-estimate: 3
+estimate: 5
 
 actual: 
