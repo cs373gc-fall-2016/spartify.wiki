@@ -2,7 +2,7 @@
 
 description: 
 
-estimate: 
+estimate: 3
 
 actual: 
 
@@ -10,7 +10,7 @@ actual:
 
 description: 
 
-estimate: 
+estimate: 8
 
 actual: 
 
@@ -18,7 +18,7 @@ actual:
 
 description: 
 
-estimate: 
+estimate: 13
 
 actual: 
 
@@ -26,7 +26,7 @@ actual:
 
 description: 
 
-estimate: 
+estimate: 5
 
 actual: 
 
@@ -34,7 +34,7 @@ actual:
 
 description: 
 
-estimate: 
+estimate: 8
 
 actual: 
 
@@ -42,7 +42,7 @@ actual:
 
 description: 
 
-estimate: 
+estimate: 8
 
 actual: 
 
@@ -50,7 +50,7 @@ actual:
 
 description: 
 
-estimate: 
+estimate: 3
 
 actual: 
 
@@ -58,7 +58,7 @@ actual:
 
 description: 
 
-estimate: 
+estimate: 8
 
 actual: 
 
@@ -66,7 +66,7 @@ actual:
 
 description: 
 
-estimate: 
+estimate: 5
 
 actual: 
 
@@ -74,7 +74,7 @@ actual:
 
 description: 
 
-estimate: 
+estimate: 5
 
 actual: 
 
@@ -82,7 +82,7 @@ actual:
 
 description: 
 
-estimate: 
+estimate: 3
 
 actual: 
 
@@ -90,6 +90,6 @@ actual:
 
 description: 
 
-estimate: 
+estimate: 3
 
 actual: 
