@@ -77,3 +77,20 @@ description:
 estimate: 5
 
 actual: 
+
+
+* Frontend: Search Results page, bold search keywords in results
+
+description: 
+
+estimate: 3
+
+actual: 
+
+* Frontend: Search Results page, paginate the results
+
+description: 
+
+estimate: 3
+
+actual: 
