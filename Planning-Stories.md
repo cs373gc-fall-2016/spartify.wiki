@@ -32,31 +32,31 @@ actual:
 
 * Backend: Single Term search
 
-description: 
+description: We need to be able to search all attributes of all of our models and generate a list of the ones containing our search term.
 
 estimate: 5
 
 actual: 
 
-* Frontend: Search Results page, display results
-
-description: 
-
-estimate: 8
-
-actual: 
-
 * Frontend: Search Bar that links to Search Results Page
 
-description: 
+description: Input for our search should be possible through a working search bar.
 
 estimate: 3
 
 actual: 
 
+* Frontend: Search Results page, display results
+
+description: The results of the search need to be displayed reasonably well, and have a clickable link to the page they are related to.
+
+estimate: 8
+
+actual: 
+
 * Backend: Multi Term Search (OR)
 
-description: 
+description: If the search query contains multiple terms, then we need to generate the union of all of those searches. This should be designed with being able to emphasize the terms in mind
 
 estimate: 8
 
@@ -64,7 +64,7 @@ actual:
 
 * Backend: Multi Term Search (AND)
 
-description: 
+description: given a multiple term query there needs to be a separate (from the OR result) set of results of pages containing all of the terms.
 
 estimate: 5
 
@@ -72,7 +72,7 @@ actual:
 
 * Quotes to make single term search for multiple keywords
 
-description: 
+description: Everything between quotes in a search query should be treated as a single term (mostly for spaces)
 
 estimate: 5
 
@@ -81,7 +81,7 @@ actual:
 
 * Frontend: Search Results page, bold search keywords in results
 
-description: 
+description: The searched terms that were found in the search results should be emphasized in some way. Obvious options include highlighting, bolding and italicizing.
 
 estimate: 3
 
@@ -89,7 +89,7 @@ actual:
 
 * Frontend: Search Results page, paginate the results
 
-description: 
+description: The number of results should be limited per page, probably to 10. This can be similar to our paginated model pages.
 
 estimate: 3
 
