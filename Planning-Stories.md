@@ -1,6 +1,6 @@
 * Finalize Wiki
 
-description: 
+description: The wiki needs 5000 words. It should be organized and detailed enough that some other group could work with out API.
 
 estimate: 3
 
@@ -8,7 +8,7 @@ actual:
 
 * Make presentation
 
-description: 
+description: It needs to last 15 minutes and include a critique of our website, and the website startupfairy.com. The critique should include what was done well, what could be better, what was learned, and what was confusing.
 
 estimate: 8
 
@@ -16,7 +16,7 @@ actual:
 
 * Page that exercises REST API of startupfairy.com
 
-description: 
+description: Our website must have a visualisation using the startupfairy API and D3.js. Ideally it should present the data in a new and interesting way
 
 estimate: 13
 
