@@ -2,97 +2,96 @@
 
 * Finalize Wiki
 
-description: The wiki needs 5000 words. It should be organized and detailed enough that some other group could work with out API.
+Description: The wiki needs 5000 words. It should be organized and detailed enough that other groups can understand our project and work without the API.
 
-estimate: 3
+Estimate time it takes (hours): 3
 
-actual: 
+Actual time it took (hours): 
 
 * Make presentation
 
-description: It needs to last 15 minutes and include a critique of our website, and the website startupfairy.com. The critique should include what was done well, what could be better, what was learned, and what was confusing.
+Description: The presentation needs to be 15 minutes and include a critique of our website and another website [startupfairy.com](startupfairy.com). The critique should include what was done well, what could be better, what was learned, and what was confusing.
 
-estimate: 8
+Estimate time it takes (hours): 8
 
-actual: 
+Actual time it took (hours): 
 
 * Page that exercises REST API of startupfairy.com
 
-description: Our website must have a visualisation using the startupfairy API and D3.js. Ideally it should present the data in a new and interesting way
+Description: Our website must have a visualization using the startupfairy API and D3.js. Ideally it should present the data in a new and interesting way.
 
-estimate: 13
+Estimate time it takes (hours): 13
 
-actual: 
+Actual time it took (hours): 
 
 * Make Pretty Splash Page
 
-description: 
+Description: Improve our Splash page so that the end product looks sleek and professional. It should include relevant pictures and a full sliding carousel.
 
-estimate: 8
+Estimate time it takes (hours): 8
 
-actual: 
+Actual time it took (hours): 
 
 * Backend: Single Term search
 
-description: We need to be able to search all attributes of all of our models and generate a list of the ones containing our search term.
+Description: We need to be able to search all attributes of all of our models and generate a list of the ones containing our search term.
 
-estimate: 5
+Estimate time it takes (hours): 5
 
-actual: 
+Actual time it took (hours): 
 
 * Frontend: Search Bar that links to Search Results Page
 
-description: Input for our search should be possible through a working search bar.
+Description: Input for our search should be possible through a working search bar.
 
-estimate: 3
+Estimate time it takes (hours): 3
 
-actual: 
+Actual time it took (hours): 
 
 * Frontend: Search Results page, display results
 
-description: The results of the search need to be displayed reasonably well, and have a clickable link to the page they are related to.
+Description: The results of the search need to be displayed reasonably well, and have a clickable link to the page they are related to.
 
-estimate: 8
+Estimate time it takes (hours): 8
 
-actual: 
+Actual time it took (hours): 
 
 * Backend: Multi Term Search (OR)
 
-description: If the search query contains multiple terms, then we need to generate the union of all of those searches. This should be designed with being able to emphasize the terms in mind
+Description: If the search query contains multiple terms, then we need to generate the union of all of those searches. This should be designed with being able to emphasize the terms in mind
 
-estimate: 8
+Estimate time it takes (hours): 8
 
-actual: 
+Actual time it took (hours): 
 
 * Backend: Multi Term Search (AND)
 
-description: given a multiple term query there needs to be a separate (from the OR result) set of results of pages containing all of the terms.
+Description: given a multiple term query, there needs to be a separate (from the OR result) set of results of pages containing all of the terms.
 
-estimate: 5
+Estimate time it takes (hours): 5
 
-actual: 
+Actual time it took (hours): 
 
 * Quotes to make single term search for multiple keywords
 
-description: Everything between quotes in a search query should be treated as a single term (mostly for spaces)
+Description: Everything between quotes in a search query should be treated as a single term (mostly for spaces).
 
-estimate: 5
+Estimate time it takes (hours): 5
 
-actual: 
-
+Actual time it took (hours): 
 
 * Frontend: Search Results page, bold search keywords in results
 
-description: The searched terms that were found in the search results should be emphasized in some way. Obvious options include highlighting, bolding and italicizing.
+Description: The searched terms that were found in the search results should be emphasized in some way. Obvious options include highlighting, bolding and italicizing.
 
-estimate: 3
+Estimate time it takes (hours): 3
 
-actual: 
+Actual time it took (hours): 
 
 * Frontend: Search Results page, paginate the results
 
-description: The number of results should be limited per page, probably to 10. This can be similar to our paginated model pages.
+Description: The number of results should be limited per page, probably to 10. This can be similar to our paginated model pages.
 
-estimate: 3
+Estimate time it takes (hours): 3
 
-actual: 
+Actual time it took (hours): 
