@@ -8,7 +8,7 @@ Estimate time it takes (hours): 3
 
 Actual time it took (hours): 
 
-2.  Make presentation
+1. Make presentation
 
 Description: The presentation needs to be 15 minutes and include a critique of our website and another website [startupfairy.com](startupfairy.com). The critique should include what was done well, what could be better, what was learned, and what was confusing.
 
