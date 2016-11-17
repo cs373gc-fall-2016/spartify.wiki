@@ -3,6 +3,7 @@
 * [[Design]]
 * [[Models]]
 * [[Data]]
+* [[Search]]
 * [[Front-End]]
 * [[Back-End]]
 * [[Tools]]
