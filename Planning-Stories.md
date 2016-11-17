@@ -38,7 +38,7 @@
 
           Estimate time it takes (hours): 5
 
-          Actual time it took (hours): 
+          Actual time it took (hours): 5
 
 * Frontend: Search Bar that links to Search Results Page
 
@@ -46,7 +46,7 @@
 
           Estimate time it takes (hours): 3
 
-          Actual time it took (hours): 
+          Actual time it took (hours): 1
 
 * Frontend: Search Results page, display results
 
@@ -54,7 +54,7 @@
 
           Estimate time it takes (hours): 8
 
-          Actual time it took (hours): 
+          Actual time it took (hours): 8
 
 * Backend: Multi Term Search (OR)
 
@@ -62,7 +62,7 @@
 
           Estimate time it takes (hours): 8
 
-          Actual time it took (hours): 
+          Actual time it took (hours): 4
 
 * Backend: Multi Term Search (AND)
 
@@ -70,7 +70,7 @@
 
           Estimate time it takes (hours): 5
 
-          Actual time it took (hours): 
+          Actual time it took (hours): 5
 
 * Quotes to make single term search for multiple keywords
 
@@ -86,7 +86,7 @@
 
           Estimate time it takes (hours): 3
 
-          Actual time it took (hours): 
+          Actual time it took (hours): 4
 
 * Frontend: Search Results page, paginate the results
 
@@ -94,4 +94,4 @@
 
           Estimate time it takes (hours): 3
 
-          Actual time it took (hours): 
+          Actual time it took (hours): 3
