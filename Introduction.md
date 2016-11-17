@@ -2,7 +2,7 @@ Software engineering is an enormous field and is rapidly expanding every day. Op
 
 # Background
 
-Github is a service that facilitates development of open source projects by providing an interface for developers to better understand and maintain their projects once they've been started. However one fantastic thing about open source projects is that anyone can contribute to anything, and Github isn't designed for finding projects to contribute to, and that is the role that OpenSourcery can fulfill.
+Github is a service that facilitates development of open source projects by providing an interface for developers to better understand and maintain their projects once they've been started. However, one fantastic thing about open source projects is that anyone can contribute to anything, and Github isn't designed for finding projects to contribute to, and that is the role that OpenSourcery can fulfill.
 The goal of OpenSourcery is to simplify a developer's search for projects to contribute to.
 The current build is [here](opensourcery.me)
 
