@@ -1,3 +1,8 @@
-#Front end
+#Front End
 
-The Search feature is implemented using SQL queries. 
+The front end accepts user searches as input from a search box. It converts the input into lower case and splits the input on spaces. The result is an array of strings that are the search terms. The front end then uses our REST API to query the back end for the search results which are returned as a list of JSON items. The front end displays both 'and' results (what we call full matches) and 'or' results (what we call partial matches). The full matches are the results that contain each search term somewhere in its attributes, for example if you search for 'microsoft java' only results that have both 'microsoft' and 'java' appearing somewhere in the attributes are displayed. Likewise the partial matches only need to have at least one of the search terms in one of the attributes. This means that the full matches are a subset of the partial matches, and that if there is only one search term then both the full matches and partial matches are the same.
+
+#Back End
+The back end accepts a list of search terms and the type of search through our REST API. The details of the API are documented in our Apiary documentation so a detailed explanation will not be given here. The backend constructs a 'column query' clause for each search term. A given 'column query' clause is a Boolean clause that is true if the given search term appears in one of the models columns(attributes). If the search type is an 'and' search then the 'column query' clauses are joined together into a larger boolean conjunctive that will be true if each search term appears in one of columns. Likewise if then the search type is an 'or' search  the 'column query' clauses are joined together into a larger boolean disjunctive that will be true if at least one of the search terms appears in one of columns.
+
+Once the Search SQL is formed, the back end uses it to query the database and returns the results as a JSON list.
