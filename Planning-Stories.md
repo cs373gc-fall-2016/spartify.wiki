@@ -6,7 +6,7 @@
 
           Estimate time it takes (hours): 3
 
-          Actual time it took (hours): 
+          Actual time it took (hours): 3
 
 * Make presentation
 
@@ -30,7 +30,7 @@
 
           Estimate time it takes (hours): 8
 
-          Actual time it took (hours): 
+          Actual time it took (hours): 8
 
 * Backend: Single Term search
 
