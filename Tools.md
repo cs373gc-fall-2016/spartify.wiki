@@ -58,5 +58,5 @@ We use the [Datables](https://datatables.net/) jQuery plugin for our tables. Thi
 ### AngularJS 2
 [Angular](https://angular.io/) encourages modularized application design through the separation of view and controller logic. Additionally, Angular provides us an intuitive API to make API calls to the GitHub API and our own backend.
 
-### ReactJS
-[React](https://facebook.github.io/react/) is a rendering framework that provides a consistent viewing experience for the user.
+### Primeng
+[Primeng](http://www.primefaces.org/primeng/) is a an AngularJS 2 libary that contains many UI widgets. We used many of Primeng's components including, but not limited to, Datables, Data Lists, Tabbed Panels, and Tool Tips in our website. This library allowed us to engage in rapid development since we could use many of these components with little to no modification.
